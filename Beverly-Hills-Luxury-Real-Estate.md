@@ -1,0 +1,1 @@
+Are you looking in **[Beverly Hills for luxury real estate](https://valeriefitzgerald.com/your-guide-to-luxury-homes-in-beverly-hills/)**? Then Valerie Fitzgerald Group is the place for you. We only bring out the best deals for you, and our expert professionals are there to guide you in every step so that you make an informed decision.
