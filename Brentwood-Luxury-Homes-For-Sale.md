@@ -1,0 +1,1 @@
+Do you wish to purchase **[Brentwood luxury homes for sale](https://valeriefitzgerald.com/community-spotlight-brentwood-los-angeles/)**? In that situation, you should contact The Valerie Fitzgerald Group. Our trained staff is available to assist you at every step so that you can make an informed decision, and we only provide you with the best prices.
